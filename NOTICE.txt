@@ -1,0 +1,3 @@
+RIDIA NOTICE
+Copyright (c) 2025 RIDIA Technology
+See docs/third_party_licenses.md for third-party notices.
